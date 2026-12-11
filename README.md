@@ -5,7 +5,7 @@ API REST con Flask + MySQL + JWT y frontend en HTML/Bootstrap/JavaScript.
 ## Requisitos previos
 
 - Python 3.10 o superior
-- MySQL o MariaDB instalado y **en ejecución**
+- MySQL o MariaDB (puede usarse XAMPP) instalado y **en ejecución**
 
 ## 1. Instalar dependencias
 
@@ -50,12 +50,12 @@ mysql -u root -p < database/02_datos_prueba.sql
 - `02_datos_prueba.sql`: carga usuarios, edificios, medidores y lecturas de ejemplo.
 - Pedirá la contraseña de MySQL. Si el usuario no es `root`, cambiar `-u root`.
 
-Archivos opcionales (no son necesarios para ejecutar el sistema):
+> También se pueden importar desde phpMyAdmin (pestaña **Importar**), primero el `01` y luego el `02`.
+
+Archivo opcional (no es necesario para ejecutar el sistema):
 
 - `03_consultas.sql`: consultas SQL de ejemplo. Solo lee datos:
   `mysql -u root -p < database/03_consultas.sql`
-- `04_backup.sql`: respaldo completo de la base. Es **alternativo** a los pasos 1 y 2
-  (no ejecutarlo junto con ellos, porque recrea las tablas).
 
 ## 3. Configurar la conexión (si es necesario)
 
@@ -97,6 +97,7 @@ Sin iniciar sesión solo se puede consultar.
 
 - `app.py`: API REST
 - `config.py`: configuración
+- `requirements.txt`: dependencias de Python
 - `templates/` y `static/`: frontend
-- `database/`: scripts SQL (tablas, datos de prueba, consultas, respaldo)
+- `database/`: scripts SQL (tablas, datos de prueba y consultas)
 - `docs/`: diagrama entidad-relación y capturas de pantalla
